@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 10:54:14",
+  "updated_at": "2026-11-30 22:57:24",
   "repo": "junhong044/tvbox-ysc-config",
   "sources": [
     {
@@ -62,9 +62,8 @@
       "id": "shiguang",
       "name": "拾光多仓",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "502 Server Error: Bad Gateway for url: http://xmbjm.fh4u.org/dc.txt",
-      "cached": true
+      "used_url": "http://xmbjm.fh4u.org/dc.txt",
+      "error": null
     },
     {
       "id": "tinghao",
