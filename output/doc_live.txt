@@ -1,12 +1,12 @@
 🕘️更新时间,#genre#
-2026-11-29 22:40:19,https://github.com
+2026-11-30 10:54:29,https://github.com
 📺纪录片频道,#genre#
-CCTV-9,http://60.187.246.195:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-9,http://60.223.94.153:9003/hls/9/index.m3u8
 CCTV-9,http://218.13.139.26:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-9,http://58.54.146.106:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-9,http://222.89.19.13:808/hls/9/index.m3u8
-CCTV-9,http://120.40.39.246:352/newlive/live/hls/10/live.m3u8
+CCTV-9,http://113.90.154.189:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-9,http://183.129.255.66:8480/hls/10/index.m3u8
+CCTV-9,http://fuxin.yunjifei.top:999/tsfile/live/0009_1.m3u8?key=txiptv
+CCTV-9,http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009
+CCTV-9,http://153.0.171.163:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV9,http://101.35.240.114:88/live.php?id=CCTV9
 CGTN纪录,https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
 CGTN纪录,https://0472.org/hls/cgtnd.m3u8
