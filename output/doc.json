@@ -18,7 +18,7 @@
     },
     {
       "key": "天涯纪录片",
-      "name": "天涯纪录片·纪录片2377",
+      "name": "天涯纪录片·纪录片2378",
       "type": 1,
       "api": "http://tyyszy.com/api.php/provide/vod",
       "searchable": 1,
@@ -29,7 +29,7 @@
     },
     {
       "key": "闪电纪录片",
-      "name": "闪电纪录片·纪录片1792",
+      "name": "闪电纪录片·纪录片1793",
       "type": 1,
       "api": "http://sdzyapi.com/api.php/provide/vod/",
       "searchable": 1,
