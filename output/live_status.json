@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02 00:00:59",
+  "updated_at": "2026-12-02 12:09:03",
   "ok_sources": 4,
   "total_sources": 4,
-  "channels": 350,
-  "lines": 809,
+  "channels": 336,
+  "lines": 736,
   "sources": [
     {
       "name": "Lightconer直播",
@@ -33,7 +33,7 @@
       "name": "Lightconer直播-直连备用",
       "url": "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt",
       "ok": true,
-      "channels": 267,
+      "channels": 266,
       "error": null,
       "format": "txt"
     }
