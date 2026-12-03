@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-03 12:28:19,https://github.com
+2026-12-04 00:22:45,https://github.com
 📺央视频道,#genre#
 CCTV,http://101.35.240.114:88/live.php?id=CCTV4K
 CCTV-4America,https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
