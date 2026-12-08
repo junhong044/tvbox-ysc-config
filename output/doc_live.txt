@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-07 22:56:49,https://github.com
+2026-12-08 10:52:17,https://github.com
 📺纪录片频道,#genre#
 CCTV-9,http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV-9,http://101.66.194.75:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
