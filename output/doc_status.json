@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 23:31:12",
+  "updated_at": "2026-12-10 11:34:30",
   "doc_sites": 3,
   "doc_site_list": [
     {
@@ -18,11 +18,12 @@
       "total": 1793
     }
   ],
-  "doc_live_channels": 4,
+  "doc_live_channels": 5,
   "doc_live_list": [
     "CCTV-9",
     "CCTV9",
     "CGTN纪录",
+    "CGTN记录",
     "之江纪录"
   ]
 }
