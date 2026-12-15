@@ -1,8 +1,8 @@
 {
-  "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
+  "spider": "https://img2.gelonghui.com/library/252d4-9c2ceac7-d615-4058-98ab-fe13818b0ce4.png;md5;‎252d4d890b6e61a4cd29c3b67f4b8a30‎",
+  "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "wallpaper": "https://深色壁纸.xxooo.cf/",
   "logo": "http://w.junce.dpdns.org/fm.gif",
-  "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "warningText": "纪录片专题源：精选 3 个含纪录片分类且实测有数据的站点，进入站点后选择「纪录片」分类即可观看。仅供学习交流，请勿商用。",
   "sites": [
     {
