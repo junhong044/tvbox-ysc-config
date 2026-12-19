@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-18 22:39:29",
+  "updated_at": "2026-12-19 10:33:35",
   "ok_sources": 4,
   "total_sources": 4,
-  "channels": 326,
-  "lines": 776,
+  "channels": 334,
+  "lines": 810,
   "sources": [
     {
       "name": "Lightconer直播",
       "url": "https://cdn.jsdelivr.net/gh/Lightconer/TVBox-Sources@main/output/live.txt",
       "ok": true,
-      "channels": 256,
+      "channels": 262,
       "error": null,
       "format": "txt"
     },
@@ -17,7 +17,7 @@
       "name": "APTV直播",
       "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/iptv.m3u",
       "ok": true,
-      "channels": 120,
+      "channels": 122,
       "error": null,
       "format": "m3u"
     },
@@ -25,7 +25,7 @@
       "name": "APTV直播-直连备用",
       "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ok": true,
-      "channels": 120,
+      "channels": 122,
       "error": null,
       "format": "m3u"
     },
@@ -33,7 +33,7 @@
       "name": "Lightconer直播-直连备用",
       "url": "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt",
       "ok": true,
-      "channels": 256,
+      "channels": 262,
       "error": null,
       "format": "txt"
     }
