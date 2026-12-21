@@ -1,11 +1,11 @@
 🕘️更新时间,#genre#
-2026-12-21 10:47:23,https://github.com
+2026-12-21 22:44:37,https://github.com
 📺纪录片频道,#genre#
-CCTV-9,http://114.241.110.52:85/tsfile/live/9/1009_1.m3u8?key=txiptv
 CCTV-9,http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-9,http://114.241.110.52:85/tsfile/live/9/1009_1.m3u8?key=txiptv
 CCTV-9,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 CCTV-9,http://192.151.150.154/live/cctv9hd.m3u8
-CCTV-9,http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV-9,http://60.13.52.236:65500/newlive/live/hls/9/live.m3u8
 CCTV-9,http://36.136.38.87:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV9,http://101.35.240.114:88/live.php?id=CCTV9
 CGTN纪录,https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
