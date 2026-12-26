@@ -1,10 +1,6 @@
 🕘️更新时间,#genre#
-2026-12-26 16:07:11,https://github.com
+2026-12-27 02:38:05,https://github.com
 📺纪录片频道,#genre#
-CCTV-9,http://101.66.194.149:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV-9,http://101.66.198.104:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV-9,http://101.66.194.243:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV-9,http://101.66.198.154:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV-9,http://122.136.195.178:8085/hls/9/index.m3u8
 CCTV-9,http://play.kankanlive.com/live/1698423397390920.m3u8
 CCTV9,http://101.35.240.114:88/live.php?id=CCTV9

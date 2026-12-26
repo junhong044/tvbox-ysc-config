@@ -1,13 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="CCTV-9" group-title="纪录片",CCTV-9
-http://101.66.194.149:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="CCTV-9" group-title="纪录片",CCTV-9
-http://101.66.198.104:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="CCTV-9" group-title="纪录片",CCTV-9
-http://101.66.194.243:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="CCTV-9" group-title="纪录片",CCTV-9
-http://101.66.198.154:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="CCTV-9" group-title="纪录片",CCTV-9
 http://122.136.195.178:8085/hls/9/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-9" group-title="纪录片",CCTV-9
 http://play.kankanlive.com/live/1698423397390920.m3u8
