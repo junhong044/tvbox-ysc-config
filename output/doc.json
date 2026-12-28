@@ -7,7 +7,7 @@
   "sites": [
     {
       "key": "红牛纪录片",
-      "name": "红牛纪录片·纪录片2513",
+      "name": "红牛纪录片·纪录片2514",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "searchable": 1,
@@ -18,7 +18,7 @@
     },
     {
       "key": "天涯纪录片",
-      "name": "天涯纪录片·纪录片2379",
+      "name": "天涯纪录片·纪录片2384",
       "type": 1,
       "api": "http://tyyszy.com/api.php/provide/vod",
       "searchable": 1,
