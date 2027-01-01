@@ -1,12 +1,13 @@
 🕘️更新时间,#genre#
-2027-01-01 17:15:57,https://github.com
+2027-01-02 05:09:31,https://github.com
 📺纪录片频道,#genre#
+CCTV-9,http://192.151.150.154/live/cctv9hd.m3u8
 CCTV-9,http://221.226.51.220:50081/newlive/live/hls/10/live.m3u8
 CCTV-9,http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV9,http://101.35.240.114:88/live.php?id=CCTV9
 CGTN纪录,https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
 CGTN纪录,https://0472.org/hls/cgtnd.m3u8
 CGTN纪录,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
-之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 之江纪录,http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
